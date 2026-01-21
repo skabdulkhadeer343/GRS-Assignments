@@ -1,0 +1,26 @@
+
+
+# Compiled object files
+*.o
+
+# Executables
+*.out
+*.exe
+
+
+# IDE / editor folders
+.vscode/
+.idea/
+
+# macOS system files
+.DS_Store
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Core dumps
+core
