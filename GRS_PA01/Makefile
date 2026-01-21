@@ -1,6 +1,6 @@
 # Compiler
 CC = gcc
-CFLAGS = -Wall -Wextra -O2 -pthread
+CFLAGS = -Wall -Wextra -O2 -pthread -lm
 
 # Targets (no executables will be uploaded)
 TARGET_A = process_program
@@ -21,12 +21,12 @@ all: $(TARGET_A) $(TARGET_B)
 
 $(TARGET_A): $(OBJ_A)
 	@echo "Linking $(TARGET_A)..."
-	$(CC) $(CFLAGS) -o $(TARGET_A) $(OBJ_A)
+	$(CC) $(CFLAGS) -o $(TARGET_A) $(OBJ_A) -lm
 	@echo "✓ Build complete: $(TARGET_A)"
 
 $(TARGET_B): $(OBJ_B)
 	@echo "Linking $(TARGET_B)..."
-	$(CC) $(CFLAGS) -o $(TARGET_B) $(OBJ_B)
+	$(CC) $(CFLAGS) -o $(TARGET_B) $(OBJ_B) -lm
 	@echo "✓ Build complete: $(TARGET_B)"
 
 # ===================== COMPILING =====================
@@ -48,7 +48,7 @@ run: run_A run_B
 
 clean:
 	@echo "Cleaning build files..."
-	rm -f *.o $(TARGET_A) $(TARGET_B)
+	rm -f *.o $(TARGET_A) $(TARGET_B) *.txt
 	@echo "✓ Clean complete!"
 
 rebuild: clean all

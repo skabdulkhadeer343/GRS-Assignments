@@ -1,0 +1,7 @@
+Program+Worker+Instances,CPU_peak(%),CPU_avg(%),Mem_peak(%),Mem_avg(%),IO_read_avg(kB/s),IO_write_avg(kB/s)
+ProgramA+cpu+2,200,187.50,0,0,56.00,37.00
+ProgramA+mem+2,180,114.53,20.4,12.10,261.42,2586.14
+ProgramA+io+2,0,0,0,0,128.00,0
+ProgramB+cpu+2,190,183.17,0,0,23.00,0
+ProgramB+mem+2,163.6,81.80,7.1,3.55,394.45,787.80
+ProgramB+io+2,0,0,0,0,60.00,0

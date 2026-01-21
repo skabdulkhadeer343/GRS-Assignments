@@ -6,6 +6,9 @@
 # Executables
 *.out
 *.exe
+process_program
+thread_program
+
 
 
 # IDE / editor folders

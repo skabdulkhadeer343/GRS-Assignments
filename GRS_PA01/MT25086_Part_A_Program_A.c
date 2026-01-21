@@ -16,7 +16,6 @@ void processes_Creation(int no_of_processes, char* worker)
         //child process
         if((id = fork()) == 0)
         {
-            printf("Process ID: %d\n", getpid());
             if(strcmp(worker, "cpu") == 0) cpu_worker(COUNT);
             else if (strcmp(worker, "io") == 0) io_worker(COUNT);
             else if (strcmp(worker, "mem") == 0) mem_worker(COUNT);
@@ -47,6 +46,5 @@ int main(int argc, char* argv[])
 
     int total_processes = atoi(argv[2]);
     char* worker_function = argv[1];
-    printf("total_processes = %d, worker_function = %s \n", total_processes, worker_function);
     processes_Creation(total_processes, worker_function);
 }
