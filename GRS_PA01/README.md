@@ -13,7 +13,7 @@ The experiments were automated using scripts, and performance metrics were colle
 ---
 
 ## Project Structure
-.
+```
 └── GRS_PA01
     ├── MT25086_Part_A_Program_A.c
     ├── MT25086_Part_A_Program_B.c
@@ -28,7 +28,7 @@ The experiments were automated using scripts, and performance metrics were colle
     ├── MT25086_Report.pdf
     ├── Makefile
     └── README.md
-
+```
 
 
 ---
