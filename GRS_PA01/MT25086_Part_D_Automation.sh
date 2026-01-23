@@ -153,6 +153,6 @@ for worker in "${WORKERS[@]}"; do
 done
 
 # ---------------------------------
-# OPTIONAL PLOTTING
+# ANALYSIS OF RESOURCES MEASURE
 # ---------------------------------
 [[ -f "${ROLL}_Part_D_Plotter.py" ]] && python3 "${ROLL}_Part_D_Plotter.py"

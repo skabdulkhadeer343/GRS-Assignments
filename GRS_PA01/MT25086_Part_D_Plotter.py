@@ -83,7 +83,7 @@ def generate_plots():
     ax.grid(alpha=0.3)
 
     plt.savefig("MT25086_Part_D_Analysis.png", dpi=300)
-    print("✅ Success: Analysis plot saved as MT25086_Part_D_Analysis.png")
+    print("Success: Analysis plot saved as MT25086_Part_D_Analysis.png")
 
 
 if __name__ == "__main__":

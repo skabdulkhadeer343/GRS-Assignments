@@ -8,6 +8,9 @@
 #define ROLL_LAST_DIGIT 6
 #define COUNT (ROLL_LAST_DIGIT * 1000)
 
+
+#pragma region Processes Creation
+//Helper function to create Child Process
 void processes_Creation(int no_of_processes, char* worker)
 {
     pid_t id;
@@ -35,8 +38,12 @@ void processes_Creation(int no_of_processes, char* worker)
     
 }
 
+
+#pragma region main
+// Main Function
 int main(int argc, char* argv[])
 {
+    //Command line Argument Validation
     if(argc < 3)
     {
         printf("To Run this process we need 2 arguments worker function and no of processes");
@@ -46,5 +53,7 @@ int main(int argc, char* argv[])
 
     int total_processes = atoi(argv[2]);
     char* worker_function = argv[1];
+
+    //helper function call
     processes_Creation(total_processes, worker_function);
 }

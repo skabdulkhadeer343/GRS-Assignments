@@ -23,8 +23,12 @@ void* thread_function(void* arg)
     return NULL;
 }
 
+
+#pragma region Thread Creation
+//Thread Creation helper function 
 void threads_creation(int no_of_threads, char* worker_function)
 {
+
     pthread_t thread_array[no_of_threads];
 
     for(int i = 0; i < no_of_threads; i++)
@@ -34,8 +38,12 @@ void threads_creation(int no_of_threads, char* worker_function)
         pthread_join(thread_array[i], NULL);
 }
 
+
+#pragma region main
+// main method
 int main(int argc, char* argv[])
 {
+    //validating arguments
     if(argc < 3)
     {
         printf("Require no of threads and worker function\n");
@@ -46,6 +54,7 @@ int main(int argc, char* argv[])
     int total_threads = atoi(argv[2]);
     char* worker_function = argv[1];
 
+    //helper function call to create threads
     threads_creation(total_threads, worker_function);
 
     return 0;
